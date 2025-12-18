@@ -8,3 +8,4 @@
    - [15.12.25](https://github.com/Psemata/master_project/wiki/15.12.25)
    - [16.12.25](https://github.com/Psemata/master_project/wiki/16.12.25)
    - [17.12.25](https://github.com/Psemata/master_project/wiki/17.12.25)
+   - [18.12.25](https://github.com/Psemata/master_project/wiki/18.12.25)
