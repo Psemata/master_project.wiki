@@ -12,3 +12,4 @@
    - [04.01.26](https://github.com/Psemata/master_project/wiki/04.01.26)
    - [05.01.26](https://github.com/Psemata/master_project/wiki/05.01.26)
    - [06.01.26](https://github.com/Psemata/master_project/wiki/06.01.26)
+   - [07.01.26](https://github.com/Psemata/master_project/wiki/07.01.26)
