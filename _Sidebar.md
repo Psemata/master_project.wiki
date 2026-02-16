@@ -22,3 +22,5 @@
 
 ## Realisation phase
    - [21.01.26](https://github.com/Psemata/master_project/wiki/21.01.26)
+
+**[Discontinued](https://github.com/Psemata/master_project/wiki/discontinued)**
